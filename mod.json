@@ -1,0 +1,23 @@
+{
+    "geode": "5.5.3",
+    "gd": {
+        "win": "2.209",
+        "android": "2.209",
+        "mac": "2.209",
+        "ios": "2.209"
+    },
+    "id": "convixed.startpos-level-finder",
+    "name": "StartPos Level Finder",
+    "version": "v1.0.2",
+    "developer": "CONVIXED",
+    "description": "Find startpos version of any level!",
+    "links": {
+        "source": "https://github.com/convixed123/StartPos-Level-Finder"
+    },
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    },
+    "tags": [
+        "utility", "enhancement", "online"
+    ]
+}
